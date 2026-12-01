@@ -1,9 +1,11 @@
 ## Project Overview
 
-This project explores the use of computer vision and embedded AI to improve waste management through automated waste classification and sorting.
+This project focuses on developing an automated waste classification and sorting system that combines computer vision, embedded AI and robotic manipulation to improve waste segregation.
 
-The system uses a convolutional neural network based on MobileNetV3Small, leveraging pretrained ImageNet weights through transfer learning to classify waste materials into three categories. The model was trained using TensorFlow, with image preprocessing and data pipeline optimisation techniques to improve classification consistency, training efficiency and generalisation.
+The system uses a deep learning model based on MobileNetV3Small to classify waste materials into three categories: paper, plastic and metal. Using transfer learning with pretrained ImageNet weights, the model achieved a classification accuracy of **91.05%**.
 
-To make the classifier suitable for deployment on resource-constrained hardware, the trained model was converted to TensorFlow Lite (TFLite) for execution on a Raspberry Pi 3 Model B.
+To enable deployment on resource-constrained hardware, the trained model was converted to TensorFlow Lite (TFLite) and deployed on a Raspberry Pi 3 Model B. The Raspberry Pi processes images, identifies the waste category and communicates the classification result to the robotic arm system.
 
-The project demonstrates how lightweight deep learning models can bring computer vision capabilities to embedded systems, providing a foundation for real-time, autonomous waste-sorting applications.
+Based on the predicted category, the robotic arm picks up the waste material and places it into the corresponding labelled collection box: paper, plastic or metal.
+
+The project demonstrates the integration of lightweight deep learning, edge computing and robotic manipulation in an automated waste-management application.
